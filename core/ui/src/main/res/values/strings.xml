@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="core_ui_retry">Retry</string>
+    <string name="core_ui_class_status_booked">Booked</string>
+    <string name="core_ui_class_status_waitlisted">Waitlisted</string>
+    <string name="core_ui_class_status_full">Full</string>
+    <string name="core_ui_class_status_cancelled">Cancelled</string>
+    <string name="core_ui_class_status_available">%d spots</string>
+</resources>

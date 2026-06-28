@@ -1,0 +1,6 @@
+com.virginactive.feature.auth.impl
+string login_button_sign_in
+string login_label_password
+string login_label_username
+string login_title
+string unknow_error

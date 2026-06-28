@@ -1,0 +1,8 @@
+com.virginactive.feature.auth.impl-pngs-0 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/generated/res/pngs/debug
+com.virginactive.feature.auth.impl-updated_navigation_xml-1 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/generated/updated_navigation_xml/debug
+com.virginactive.feature.auth.impl-mergeDebugResources-2 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.virginactive.feature.auth.impl-mergeDebugResources-3 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.virginactive.feature.auth.impl-debug-4 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/intermediates/merged_res/debug/mergeDebugResources
+com.virginactive.feature.auth.impl-debug-5 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/build/intermediates/packaged_res/debug/packageDebugResources
+com.virginactive.feature.auth.impl-debug-6 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/src/debug/res
+com.virginactive.feature.auth.impl-main-7 /Users/frankyang/Downloads/Dev_interview/virgin_active/feature/auth/impl/src/main/res

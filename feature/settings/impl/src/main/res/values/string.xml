@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feature_settings_impl_title">Settings</string>
+    <string name="feature_settings_impl_loading">Loading…</string>
+    <string name="feature_settings_impl_dismiss_dialog_button_text">OK</string>
+    <string name="feature_settings_impl_dynamic_color_preference">Dynamic color</string>
+    <string name="feature_settings_impl_dynamic_color_yes">Yes</string>
+    <string name="feature_settings_impl_dynamic_color_no">No</string>
+    <string name="feature_settings_impl_dark_mode_preference">Dark mode</string>
+    <string name="feature_settings_impl_dark_mode_config_system_default">System default</string>
+    <string name="feature_settings_impl_dark_mode_config_light">Light</string>
+    <string name="feature_settings_impl_dark_mode_config_dark">Dark</string>
+    <string name="feature_settings_impl_color_preference">Color</string>
+    <string name="settings_button_ok">OK</string>
+    <string name="settings_button_logout">Log out</string>
+</resources>

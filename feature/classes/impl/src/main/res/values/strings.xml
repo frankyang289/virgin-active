@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="timetable_title">Timetable</string>
+    <string name="timetable_error_loading">Failed to load timetable.</string>
+<string name="timetable_no_classes">No classes today.</string>
+
+    <string name="class_detail_title">Class Details</string>
+    <string name="class_detail_not_found">Class not found.</string>
+    <string name="class_detail_error_loading">Could not load class details.</string>
+<string name="class_detail_label_start">Starts</string>
+    <string name="class_detail_label_end">Ends</string>
+    <string name="class_detail_label_type">Type</string>
+    <string name="class_detail_label_spots">Spots</string>
+    <string name="class_detail_label_status">Status</string>
+    <string name="class_detail_spots_available">%1$d of %2$d available</string>
+    <string name="class_detail_spots_full">Full · %1$d on waitlist</string>
+    <string name="class_detail_button_book">Book class</string>
+    <string name="class_detail_button_join_waitlist">Join waitlist</string>
+    <string name="class_detail_button_cancel_booking">Cancel booking</string>
+    <string name="class_detail_button_leave_waitlist">Leave waitlist</string>
+    <string name="class_detail_booking_failed_title">Booking failed</string>
+    <string name="class_detail_booking_failed_message">Something went wrong. Please try again.</string>
+    <string name="class_detail_cancel_warning_title">Late cancellation</string>
+    <string name="class_detail_cancel_warning_message">This class starts within 12 hours. Cancelling now may forfeit any cost associated with your booking.</string>
+    <string name="class_detail_cancel_confirm">Cancel anyway</string>
+
+    <string name="class_status_cancelled">Cancelled</string>
+
+    <string name="booking_confirmation_title">Booking confirmed</string>
+    <string name="booking_confirmation_booked_headline">You\'re booked!</string>
+    <string name="booking_confirmation_waitlisted_headline">You\'re on the waitlist</string>
+    <string name="booking_confirmation_waitlist_position">Position %1$d on the waitlist</string>
+    <string name="booking_confirmation_duration">%1$s – %2$s</string>
+    <string name="booking_confirmation_button_add_to_calendar">Add to calendar</string>
+    <string name="booking_confirmation_button_set_reminder">Set reminder</string>
+    <string name="booking_confirmation_button_done">Done</string>
+
+    <string name="nav_back">Back</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

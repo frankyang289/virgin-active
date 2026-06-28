@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+string home_button_retry
+string home_carousel_no_classes
+string home_carousel_view_all
+string home_club_open_today
+string home_error_loading
+string home_settings_content_description
+string home_title

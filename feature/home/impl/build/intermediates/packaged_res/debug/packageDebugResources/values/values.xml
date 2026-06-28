@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_button_retry">Retry</string>
+    <string name="home_carousel_no_classes">No classes to show</string>
+    <string name="home_carousel_view_all">View all</string>
+    <string name="home_club_open_today">Open today: %1$s</string>
+    <string name="home_error_loading">Something went wrong. Please try again.</string>
+    <string name="home_settings_content_description">Settings</string>
+    <string name="home_title">Home</string>
+</resources>

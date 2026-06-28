@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Virgin Active</string>
+    <string name="nav_label_home">Home</string>
+    <string name="nav_label_classes">Classes</string>
+</resources>

@@ -1,0 +1,5 @@
+int string login_button_sign_in 0x0
+int string login_label_password 0x0
+int string login_label_username 0x0
+int string login_title 0x0
+int string unknow_error 0x0

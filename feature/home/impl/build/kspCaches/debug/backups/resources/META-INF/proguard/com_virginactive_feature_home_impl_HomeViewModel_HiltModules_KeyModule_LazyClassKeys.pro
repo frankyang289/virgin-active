@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.virginactive.feature.home.impl.HomeViewModel
